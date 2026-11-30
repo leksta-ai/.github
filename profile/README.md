@@ -18,4 +18,4 @@
 
 ## Links
 
-[Website](https://leksta.ai) | [Blog](https://leksta.ai/blog) | [YouTube](https://www.youtube.com/@leksta-ai) | [contact@leksta.by](mailto:contact@leksta.by)
+[Website](https://leksta.ai) | [Blog](https://leksta.ai/blog) | [YouTube](https://www.youtube.com/@leksta-ai) | [contact@leksta.ai](mailto:contact@leksta.ai)
